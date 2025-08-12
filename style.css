@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+    color: #333;
+}
+
+header, footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+main {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+section, aside {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+#contact {
+    flex: 1 1 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#contact form {
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#contact input, #contact textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#contact button {
+    padding: 10px;
+    background: #28a745;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#todo {
+    flex: 1 1 60%;
+}
+
+#todo input, #todo button {
+    padding: 10px;
+    margin: 5px 0;
+}
+
+#addTaskBtn {
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#taskList {
+    list-style: none;
+    margin-top: 10px;
+}
+
+#taskList li {
+    display: flex;
+    align-items: center;
+    background: #fafafa;
+    padding: 8px;
+    border-radius: 5px;
+    margin-bottom: 5px;
+}
+
+#taskList img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-left: 10px;
+}
+
+aside {
+    flex: 1 1 30%;
+}
+
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;
+    }
+    aside {
+        order: 3;
+    }
+    #todo {
+        order: 2;
+    }
+    #contact {
+        order: 1;
+    }
+}
